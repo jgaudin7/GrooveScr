@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrooveScr : Donnez vie à vos vinyles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="profile">
+        <p class="project-name">GrooveScr</p>
+        <h1>Jeremy Gaudin</h1>
+        <img class="profile-image" src="images/photo profil Jeremy.jpg" alt="Photo de profil de Jeremy Gaudin">
+        <p>Collectionneur de vinyles de tout horizon</p>
+    </header>
+
+    <main>
+
+    <section class="collection">
+        <h2>Ma Collection de Vinyles</h2>
+
+        <div class="vinyl-grid">  
+
+            <article class="vinyl-card">
+                <img src="images/barry white-the collection.jpg" alt="Barry White : The Collection LP">
+                <h3>Barry White : The Collection LP</h3>
+                <p>Année : 1981</p>
+                <p>Genre : Soul Funk</p>
+                <span class="value">Valeur : 25€</span>
+                <span class="badge keep">En collection</span>
+            </article>
+
+            <article class="vinyl-card">
+                <img src="images/bonobo-fragments.jpg" alt="Bonobo : Fragments LP">
+                <h3>Bonobo : Fragments LP</h3>
+                <p>Année : 2022</p>
+                <p>Genre : Trip Hop</p>
+                <span class="value">Valeur : 40€</span>
+                <span class="badge sale">En vente</span>
+            </article>
+
+            <article class="vinyl-card">
+                <img src="images/david bowie-legacy.jpg" alt="David Bowie : Legacy LP">
+                <h3>David Bowie : Legacy LP</h3>
+                <p>Année : 2016</p>
+                <p>Genre : Rock</p>
+                <span class="value">Valeur : 70€</span>
+                <span class="badge keep">En collection</span>
+            </article>
+
+             <article class="vinyl-card">
+                <img src="images/gidge-new light.jpg" alt="Gidge : New Light LP">
+                <h3>Gidge : New Light LP</h3>
+                <p>Année : 2020</p>
+                <p>Genre : Trip Hop</p>
+                <span class="value">Valeur : 30€</span>
+                <span class="badge keep">En collection</span>
+            </article>
+
+             <article class="vinyl-card">
+                <img src="images/jorja smith-falling or flying.jpg" alt="Jorja Smith : Falling or Flying LP">
+                <h3>Jorja Smith : Falling or Flying LP</h3>
+                <p>Année : 2023</p>
+                <p>Genre : Soul</p>
+                <span class="value">Valeur : 30€</span>
+                <span class="badge sale">En vente</span>
+            </article>
+
+             <article class="vinyl-card">
+                <img src="images/magdalena bay-image.jpg" alt="Magdalena Bay - Image LP">
+                <h3>Magdalena Bay - Image LP</h3>
+                <p>Année : 2024</p>
+                <p>Genre : Electro Rock</p>
+                <span class="value">Valeur : 100€</span>
+                <span class="badge keep">En collection</span>
+            </article>
+
+        </div>
+    </section>
+
+        <section class="add-vinyl">
+            <h2>Ajouter un Vinyle à ma Collection</h2>
+            <form id="addVinylForm">
+                <label for="albumName">Nom de l'Album:</label>
+                <input type="text" id="albumName" name="albumName" required>
+
+                <label for="artistName">Nom de l'Artiste:</label>
+                <input type="text" id="artistName" name="artistName" required>
+
+                <label for="genre">Genre:</label>
+                <select id="genre" name="genre" required>
+                    <option value="">Sélectionnez un genre</option>
+                    <option value="Disco Funk">Disco Funk</option>
+                    <option value="Trip Hop">Trip Hop</option>
+                    <option value="House">House</option>
+                </select>
+
+                <button type="submit">Ajouter</button>
+            </form>
+    </section>
+
+    <section class="stats">
+        <h2>Statistiques de ma Collection</h2>
+        <p>Total de vinyles : 6</p>
+        <p>Genres les plus présents : Disco Soul Funk, Trip Hop, Electro Rock </p>
+        <p>Valeur totale estimée : 295€</p>
+        <p>Vinyles en vente : 2</p>
+    </section>
+
+    <section class="resale">
+        <h2>Revente de Vinyles</h2>
+        <p>Je vends certains de mes vinyles pour faire de la place dans ma collection. Contactez-moi pour plus d'informations.
+        </p>
+
+        <ul>
+            <li>Jorja Smith : Falling or Flying LP - 30€</li>
+            <li>Bonobo : Fragments LP - 40€</li>
+        </ul>
+
+    </section>
+    
+    </main>
+
+</body>
+</html>

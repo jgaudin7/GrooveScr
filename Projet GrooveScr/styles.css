@@ -1,0 +1,235 @@
+/* 1.mise en forme du body de base */
+body {
+    margin: 0;    /* Supprime les marges par défaut du navigateur */
+    font-family: arial, sans-serif;
+    background-color: #f4efe7;
+    color: #1f1e1e;
+}   /*Toute ma page n’a plus de marge par défaut, utilise une police lisible, un fond chaud, et un texte sombre.*/
+
+/* 2. Mise en forme de l'en-tête de profil Header*/
+.profile {
+    padding: 50px/*espace haut bas */ 20px/*espace gauche droit */; /* Ajoute de l'espace autour du contenu de l'en-tête */ 
+    text-align: center; /* Centre le texte dans l'en-tête de profil */
+    background-color: #1f1f1f; /* Couleur de fond sombre pour l'en-tête de profil */
+    color: white; /* Couleur du texte blanche pour contraster avec le fond sombre */
+}
+
+/* 3. Mise en forme du nom du projet */
+.project-name {
+    margin: 0; /* Supprime les marges par défaut */
+    text-transform: uppercase; /* Met le nom du projet en majuscules */
+    letter-spacing: 2px; /* Ajoute de l'espacement entre les lettres pour un effet plus stylisé */  
+    color: #d6a84f; /* Couleur dorée pour le nom du projet */
+    font-size: 36px; /* A CONTROLER !!!!! Taille de police plus grande pour le nom du projet */
+    font-weight: bold; /* Met le nom du projet en gras */
+}
+
+/* 4. Mise en forme de l'image de profil */
+.profile-image {
+    width: 110px;
+    height: 110px;
+    margin-top: 24px; /* Ajoute de l'espace au-dessus de l'image de profil */
+    border-radius: 50%; /* Rend l'image de profil circulaire */
+    object-fit: cover;
+    border: 3px solid #d6a84f; /* Ajoute une bordure dorée autour de l'image de profil */
+}
+
+/* 5. Mise en forme du nom de l'utilisateur */
+.profile h1 {
+    margin: 16px 0 8px; /* Ajoute de l'espace au-dessus et en dessous du nom de l'utilisateur */
+    font-size: 28px; /* Taille de police plus grande pour le nom de l'utilisateur */
+}
+
+/* 6. Mise en forme de la description de l'utilisateur */
+.profile p:last-child {
+    margin: 0; /* Supprime les marges par défaut */
+    font-size: 16px; /* Taille de police plus grande pour la description de l'utilisateur */
+    color: #e8e0d1; /* Couleur pour la description de l'utilisateur */
+}
+
+/* 7. Mise en forme du contenu principal main */
+main {
+    width: 90%; /* Limite la largeur du contenu principal à 90% de la largeur de la page */
+    max-width: 1100px; /* Limite la largeur maximale du contenu principal à 1100px */
+    margin: 40px auto; /* Centre le contenu principal horizontalement */
+}
+
+/* 8. Mise en forme des sections de contenu */
+section {
+    margin-bottom: 50px; /* Ajoute de l'espace en dessous de chaque section */
+}
+
+/* 9. Mise en forme des titres de section */
+section h2 {
+    font-size: 28px; /* Taille de police plus grande pour les titres de section */
+    margin-bottom: 24px; /* Ajoute de l'espace en dessous des titres de section */
+}
+
+/* 10. Mise en forme de la grille de vinyles */
+.collection { /* Ajoute une bordure, un fond semi-transparent et un peu de padding pour la section de la collection de vinyles */
+    padding: 24px;
+    border: 1px solid rgba(214, 168, 79, 0.25);
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.45);
+}
+.vinyl-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Crée une grille avec 3 colonnes de largeur égale */
+    gap: 24px;
+}
+
+/* 11. Mise en forme des cartes vinyles */
+.vinyl-card {
+    background-color: white; /* Couleur de fond blanche pour les cartes vinyles */
+    border-radius: 12px; /* Ajoute des coins arrondis aux cartes vinyles */
+    box-shadow: 0 8px 20px rgba(31, 31, 31, 0.10); /* Ajoute une ombre légère pour donner de la profondeur aux cartes vinyles */
+    padding: 16px; /* Ajoute de l'espace à l'intérieur des cartes vinyles */ 
+    transition: transform 0.35s ease, box-shadow 0.35s ease; /* Ajoute une transition douce pour les transformations et les ombres */ 
+    /*TRANSITION incorporé au point 18 mais plus propre de le mettre ici pour éviter les répétitions*/
+}
+
+/* 12. Mise en forme des images de vinyles */
+.vinyl-card img {
+    width: 100%; /* L'image de vinyle prend toute la largeur de la carte */
+    aspect-ratio: 1 / 1; /* Assure que l'image de vinyle est carrée */
+    object-fit: contain; /* Assure que l'image de vinyle remplit la zone sans être déformée */
+    border-radius: 8px; /* Ajoute des coins arrondis aux images de vinyles */
+    background-color: #f4efe7; /* Couleur de fond pour les images de vinyles, au cas où elles ne rempliraient pas toute la zone */
+    box-shadow: 0 8px 20px rgba(31, 31, 31, 0.10); /* Ajoute une ombre légère pour donner de la profondeur aux images de vinyles */
+    border: 1px solid rgba(214, 168, 79, 0.45); /* Ajoute une bordure légère autour des images de vinyles pour les faire ressortir */
+}
+
+/* 13. Mise en forme des titres de vinyles */
+.vinyl-card h3 {
+    margin: 14px 0 10px; /* Ajoute de l'espace au-dessus et en dessous des titres de vinyles */
+    font-size: 18px; /* Taille de police plus grande pour les titres de vinyles */
+}
+.vinyl-card p {
+    margin: 6px 0; /* Supprime les marges par défaut */
+    font-size: 14px; /* Taille de police plus grande pour les descriptions de vinyles */
+    color: #4b4640; /* Couleur du texte pour les descriptions de vinyles */
+}
+
+/* 14. Mise en forme valeur éstimée */
+.value {
+    display: block; /* Affiche la valeur estimée sur une nouvelle ligne */
+    margin: 14px 0; /* Ajoute de l'espace au-dessus de la valeur */
+    font-weight: bold; /* Met la valeur estimée en gras */
+    color: #1f1f1f ; /* Couleur noire pour la valeur estimée */
+}
+
+/* 15. Style commun des badges */
+.badge {
+    display: inline-block; /* Affiche les badges en ligne */
+    padding: 7px 12px; /* Ajoute de l'espace à l'intérieur des badges */
+    border-radius: 20px; /* Ajoute des coins arrondis aux badges */
+    font-size: 14px; /* Taille de police plus petite pour les badges */
+    font-weight: bold; /* Met le texte des badges en gras */
+}
+
+/* 16. Badge pour les vinyles conservés */
+.keep {
+    background-color: #e8e0d1; /* Couleur de fond dorée pour les vinyles conservés */
+    color: #1f1f1f; /* Couleur du texte noire pour les vinyles conservés */
+}
+
+/* 17. Badge pour les vinyles à vendre */
+.sale {
+    background-color: #d6a84f; /* Couleur de fond sombre pour les vinyles à vendre */
+    color: #1f1f1f; /* Couleur du texte dorée pour les vinyles à vendre */
+}
+
+/* 18. Effet de survol sur les cartes vinyles */
+.vinyl-card:hover {
+    transform: translateY(-10px); /* Déplace légèrement la carte vers le haut au survol */
+    box-shadow: 0 14px 28px rgba(31, 31, 31, 0.18); /* Augmente l'ombre au survol */
+}
+
+/* 19. mise en formes des stats */
+.stats {
+    padding: 24px;
+    background-color: #1f1f1f;
+    color: white;
+    border-radius: 16px;    
+}
+
+.stats p {
+    margin: 10px 0; /* Ajoute de l'espace au-dessus et en dessous de chaque statistique */
+    color: #e8e0d1; /* Couleur de texte pour les statistiques */
+}
+
+/* 20. Mise en forme section revente */
+.resale {
+    padding: 24px;
+    background-color: white;
+    border-radius: 16px;    
+    border: 1px solid rgba(214, 168, 79, 0.30); /* Ajoute une bordure légère pour faire ressortir la section de revente */
+}
+
+.resale p {
+    color: #4b4640; /* Couleur de texte pour la section de revente */
+    line-height: 1.6;
+}
+
+.resale ul {
+    margin-top: 16px; /* Ajoute de l'espace au-dessus de la liste */
+    padding-left: 20px; /* Ajoute un retrait à gauche pour les éléments de la liste */
+}
+
+.resale li {
+    margin-bottom: 8px; /* Ajoute de l'espace en dessous de chaque élément de la liste */
+    font-weight: bold;
+}
+
+
+/* 21. Mise en forme du formulaire */
+.add-vinyl {
+    padding: 24px;
+    background-color: white;
+    border-radius: 16px;
+    border: 1px solid rgba(31, 31, 31, 0.08); /* Ajoute une bordure légère pour faire ressortir la section du formulaire */
+}
+
+.add-vinyl form {
+    display: grid;
+    gap: 12px;
+}
+
+.add-vinyl label {
+    font-weight: bold; /* Met les étiquettes du formulaire en gras */
+    font-size: 14px; /* Taille de police pour les étiquettes du formulaire */
+}
+
+.add-vinyl input, 
+.add-vinyl select {
+    padding: 12px; /* Ajoute de l'espace à l'intérieur des champs de saisie et des menus déroulants */
+    border: 1px solid #d8cfc1; /* Ajoute une bordure légère aux champs de saisie et aux menus déroulants */
+    border-radius: 8px; /* Ajoute des coins arrondis aux champs de saisie et aux menus déroulants */
+    font-size: 16px; /* Taille de police pour les champs de saisie et les menus déroulants */
+    background-color: #fdfaf5; /* Couleur de fond pour les champs de saisie et les menus déroulants */
+}
+
+.add-vinyl button {
+    margin-top: 8px; /* Ajoute de l'espace au-dessus du bouton */
+    padding: 12px 16px; /* Ajoute de l'espace à l'intérieur du bouton */
+    border: none;
+    border-radius: 8px; /* Ajoute des coins arrondis au bouton */
+    background-color: #d6a84f; /* Couleur de fond pour le bouton */
+    color: #1f1f1f;
+    font-weight: bold;
+    cursor: pointer; /* Change le curseur en pointeur au survol du bouton */   
+}   
+
+/* 22. Effet au survol du bouton */
+.add-vinyl button {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.add-vinyl button:hover {
+    background-color: #c0933d;
+    transform: translateY(-2px);
+}
+
+.add-vinyl button:active {
+    transform: translateY(0);
+}
