@@ -1,5 +1,5 @@
 # GrooveScr
-Site de collection et revente de vinyles | Projet personnel en HTML, CSS et JavaScript
+Site de collection et revente de vinyles | Projet personnel en HTML, CSS et JavaScript en cours d'élaboration
 
 <img width="1882" height="862" alt="Capture d&#39;écran GrooveScr 1" src="https://github.com/user-attachments/assets/c524641c-030b-4610-92ca-18ab3f59851b" />
 
